@@ -1,0 +1,16 @@
+{
+  "name": "dutch-den-haag-roleplay-bot",
+  "version": "1.0.0",
+  "description": "Discord-bot voor tickets, regels en welkomstberichten van Dutch Den Haag Roleplay.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/config.js && node --check src/panels.js && node --check src/tickets.js && node --check src/interactions.js"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "dependencies": {
+    "discord.js": "^14.28.0",
+    "dotenv": "^16.6.1"
+  }
+}
